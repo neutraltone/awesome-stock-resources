@@ -87,6 +87,7 @@ These following photography resources are those who have declared their own usag
 * [Kaboom Pics](https://kaboompics.com/) - [:copyright:](https://kaboompics.com/page/license-and-faq) Great place to get breathtaking Free Pictures for business or personal projects.
 * [morgueFile](https://morguefile.com/) - [:copyright:](https://morguefile.com/terms) Free photo archive by creatives, for creatives.
 * [Photober](https://www.photober.com/) - [:copyright:](https://www.photober.com/terms/) Free of charge photo downloading site for personal or commercial use.
+* [Photos for Businesses](https://photosforbusinesses.com/) - [:copyright:](https://photosforbusinesses.com/license/) Free AI-generated photos for small businesses, organized by type of business and use.
 * [PhotoStockEditor](https://photostockeditor.com) - [:copyright:](https://photostockeditor.com/#small-dialog) High-resolution weekly images for Personal & Commercial use.
 * [Pic Jumbo](https://picjumbo.com/) - [:copyright:](https://picjumbo.com/faq-and-terms/) Totally free photos for your commercial & personal works.
 * [Picography](https://picography.co/) - [:copyright:](https://picography.co/terms/) Free hi-resolution photos. Use them however you like.
