@@ -257,6 +257,7 @@ A selection of websites offering color schemes.
 * [Brand Colors](https://brandcolors.net/) - Official color codes for the world's biggest brands.
 * [Branition Colors](https://branition.com/colors) - Hand-curated collection of color pallets best fitted for branding.
 * [Color Hunt](https://colorhunt.co/) - A place to discover, create, and share color palettes.
+* [ColorInvert](https://colorinvert.com/) - Free browser-based tool to invert image colors and generate negative color palettes locally with no uploads.
 * [Colorful Gradients](https://colorfulgradients.tumblr.com/) - Gradients automatically created by a computer. 48 times daily.
 * [Colour Lovers](https://www.colourlovers.com) - A creative community where people from around the world create and share colors, palettes and patterns.
 * [Coolhue 2.0](https://webkul.github.io/coolhue/) - Coolest handpicked Gradient Palette and Swatch for your next super amazing stuff.
