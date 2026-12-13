@@ -236,6 +236,7 @@ A collection for SVG icon resources which can be used in your interface and webs
 * [Free Icons](https://icons.download/) - [:copyright:](https://icons.download/license.html) Open-source vector icons in 16 styles for any project.
 * [Game Icons](https://game-icons.net/) - [:copyright:](https://creativecommons.org/licenses/by/3.0/) A growing collection of SVG icons aimed mostly at video games.
 * [Glow Icons](https://www.glowui.com/icons) - [:copyright:](https://opensource.org/licenses/MIT) 442 open source icons in 2 styles, made for interfaces.
+* [GlyphWall](https://glyphwall.pages.dev/) - [:copyright:](https://creativecommons.org/publicdomain/zero/1.0/) 3,072 minimalist CC0 SVG icons with an online icon composer and instant SVG, JSX, and PNG export.
 * [Heroicons](https://heroicons.com/) - [:copyright:](https://opensource.org/licenses/MIT) Beautiful, free SVG icons from the makers of Tailwind CSS.
 * [Humbleicons](https://humbleicons.com/) - [:copyright:](https://opensource.org/licenses/MIT) A pack of 227 simple, neutral, carefully crafted icons that you can use in your personal and commercial projects for free.
 * [Iconhunt](https://www.iconhunt.site/) - A search engine with 150.000+ free, open sources icons.
