@@ -149,6 +149,7 @@ A collection of resources which contain stock graphical elements which don't fit
 * [Mega Doodles Pack](https://github.com/MariaLetta/mega-doodles-pack) - [:copyright:](https://creativecommons.org/licenses/by-sa/4.0/) Free and big CC Attribution-ShareAlike 4.0 vector pack with hand-drawn doodles for presentations, social media, blog posts and so on.
 * [Open Doodles](https://www.opendoodles.com) - [:copyright:](https://creativecommons.org/publicdomain/zero/1.0/) CC-0-licensed vector sketches/cliparts with generator and compositions.
 * [Sketch Repo](https://sketchrepo.com/) - [:copyright:](https://sketchrepo.com/about/) Sketch Repo is a great place to discover Sketch App resources for your next design project.
+* [SVG Design Factory](https://svgdesignfactory.com/) - [:copyright:](https://svgdesignfactory.com/license.html) Free commercial-use SVG and AutoCAD R12 DXF vector cut files, 3D icons, and 300 DPI transparent PNGs with no signup required.
 * [Vecteezy](https://www.vecteezy.com/) - [:copyright:](https://www.vecteezy.com/terms) Discover & download free vector art from a community of Illustrators.
 
 ## Videos
