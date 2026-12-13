@@ -258,6 +258,7 @@ A selection of websites offering color schemes.
 * [Branition Colors](https://branition.com/colors) - Hand-curated collection of color pallets best fitted for branding.
 * [Color Hunt](https://colorhunt.co/) - A place to discover, create, and share color palettes.
 * [Colorful Gradients](https://colorfulgradients.tumblr.com/) - Gradients automatically created by a computer. 48 times daily.
+* [ColorQueue](https://colorqueue.com/) - Free zero-signup color palette generator, WCAG and APCA contrast checker with OKLCH Auto-Fix, 239 static 4K gradients, and 103 WebGPU shaders.
 * [Colour Lovers](https://www.colourlovers.com) - A creative community where people from around the world create and share colors, palettes and patterns.
 * [Coolhue 2.0](https://webkul.github.io/coolhue/) - Coolest handpicked Gradient Palette and Swatch for your next super amazing stuff.
 * [Coolors](https://coolors.co/) - The super fast color schemes generator for cool designers.
