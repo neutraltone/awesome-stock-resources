@@ -180,6 +180,7 @@ A mixture of CSS and image based pattern resources.
 Websites offering images suitable for texturing objects for 3D graphics.
 
 * [TextureHaven](https://texturehaven.com) - [:copyright: CC0-licensed](https://creativecommons.org/publicdomain/zero/1.0/) High quality set of textures with CC0 license.
+* [Material Collection Room](https://myassetroom.com) - Searchable catalog of 40,000+ 3D models, PBR materials, textures, HDRIs, game icons, and audio with live in-browser 3D previews and 117 themed sets.
 
 ## Fonts
 
