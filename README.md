@@ -110,6 +110,7 @@ A collection of links to public domain photography resources.
 
 The photographs on the following resources require Attribution unless otherwise stated on the website itself. These use a mixture of license, all of which have been linked to next to them.
 
+* [Aperture Stock](https://aperture-stock.com/free-stock-photos) - [:copyright:](https://aperture-stock.com/free-stock-photos#license) 40 free photos of chefs, baking, food and holidays, shot on camera, no AI (Requires attribution).
 * [BucketListly](https://photos.bucketlistly.com/) - A free creative common collection of travel photos anyone can use.
 * [IM Creator](https://imcreator.com/free) - Also includes Website templates and icons. Some ([CC0-licensed](https://creativecommons.org/publicdomain/zero/1.0/)) works, check the license before use.
 * [NASA Jet Propulsion Laboratory](https://www.jpl.nasa.gov/spaceimages/) - [:copyright:](https://www.jpl.nasa.gov/imagepolicy/) Graphics and photos of space and spaceflight.
