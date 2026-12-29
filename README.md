@@ -149,6 +149,7 @@ A collection of resources which contain stock graphical elements which don't fit
 * [Mega Doodles Pack](https://github.com/MariaLetta/mega-doodles-pack) - [:copyright:](https://creativecommons.org/licenses/by-sa/4.0/) Free and big CC Attribution-ShareAlike 4.0 vector pack with hand-drawn doodles for presentations, social media, blog posts and so on.
 * [Open Doodles](https://www.opendoodles.com) - [:copyright:](https://creativecommons.org/publicdomain/zero/1.0/) CC-0-licensed vector sketches/cliparts with generator and compositions.
 * [Sketch Repo](https://sketchrepo.com/) - [:copyright:](https://sketchrepo.com/about/) Sketch Repo is a great place to discover Sketch App resources for your next design project.
+* [Stick Figure SVG Poses](https://github.com/stickfigure-ai/stick-figure-svg-poses) - [:copyright:](https://creativecommons.org/publicdomain/zero/1.0/) CC0-licensed pack of 60 hand-drawn vector stick figure poses (20 poses in Ink, Chalkboard Dark, and Excalidraw themes).
 * [Vecteezy](https://www.vecteezy.com/) - [:copyright:](https://www.vecteezy.com/terms) Discover & download free vector art from a community of Illustrators.
 
 ## Videos
